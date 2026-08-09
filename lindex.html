@@ -215,7 +215,10 @@ body { font-family: var(--sans); background: var(--cream); color: var(--text); o
 /* ==============================
    BIENVENIDA
    ============================== */
-#bienvenida { background:var(--white); position:relative; overflow:hidden; }
+#bienvenida { background:linear-gradient(160deg,rgba(16,24,43,.55),rgba(30,42,71,.45)),url('fonde3.png') center/cover no-repeat var(--navy-dark); position:relative; overflow:hidden; }
+#bienvenida .bienvenida-text{ color:rgba(255,255,255,.88); }
+#bienvenida .bienvenida-parents{ color:var(--gold-light); }
+#bienvenida .bienvenida-invite{ color:rgba(255,255,255,.72); }
 .bienvenida-text {
   font-family:var(--serif); font-style:italic;
   font-size:clamp(1rem,2.4vw,1.3rem);
@@ -236,7 +239,9 @@ body { font-family: var(--sans); background: var(--cream); color: var(--text); o
 /* ==============================
    LE ESPERAMOS (transición antes del RSVP)
    ============================== */
-#esperamos { background:linear-gradient(160deg,var(--warm),var(--beige-light)); text-align:center; padding:4.5rem 2rem; position:relative; }
+#esperamos { background:linear-gradient(160deg,rgba(16,24,43,.55),rgba(30,42,71,.45)),url('fondo2.png') center/cover no-repeat var(--navy-dark); text-align:center; padding:4.5rem 2rem; position:relative; }
+#esperamos .esperamos-script{ color:var(--gold-light); }
+#esperamos .esperamos-sub{ color:rgba(255,255,255,.65); }
 .esperamos-row { display:flex; align-items:center; justify-content:center; gap:1.5rem; margin-bottom:1rem; }
 .esperamos-row .icon-horseshoe { width:30px; height:36px; color:var(--gold); }
 .esperamos-script { font-family:var(--script); font-size:clamp(2.6rem,8vw,4rem); color:var(--navy); }
@@ -246,7 +251,7 @@ body { font-family: var(--sans); background: var(--cream); color: var(--text); o
    COUNTDOWN — RING CLOCK
    ============================== */
 #countdown {
-  background:linear-gradient(135deg,var(--navy) 0%,var(--navy-dark) 100%);
+  background:linear-gradient(135deg,rgba(30,42,71,.55) 0%,rgba(16,24,43,.68) 100%),url('fondo2.png') center/cover no-repeat var(--navy-dark);
   padding:5rem 2rem; text-align:center; position:relative; overflow:hidden;
 }
 #countdown::before {
@@ -271,7 +276,10 @@ body { font-family: var(--sans); background: var(--cream); color: var(--text); o
 /* ==============================
    FAMILIA
    ============================== */
-#familia { background:var(--white); }
+#familia { background:linear-gradient(160deg,rgba(16,24,43,.55),rgba(30,42,71,.45)),url('fondo1.png') center/cover no-repeat var(--navy-dark); }
+#familia .eyebrow{ color:var(--gold-light); }
+#familia .section-title{ color:#fff; }
+#familia .section-title em{ color:var(--gold-light); }
 .familia-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1.75rem; margin-top:3rem; }
 @media(max-width:760px){ .familia-grid{grid-template-columns:1fr} }
 .familia-card { background:var(--cream); border:1px solid var(--gold-light); border-radius:10px; padding:2.5rem 1.75rem; text-align:center; }
@@ -282,9 +290,14 @@ body { font-family: var(--sans); background: var(--cream); color: var(--text); o
 /* ==============================
    CORTE DE HONOR
    ============================== */
-#corte { 
-  background:linear-gradient(160deg,var(--cream),var(--warm)); 
+#corte {
+  background:linear-gradient(160deg,rgba(16,24,43,.55),rgba(30,42,71,.45)),url('fondo2.png') center/cover no-repeat var(--navy-dark);
 }
+#corte .eyebrow{ color:var(--gold-light); }
+#corte .section-title{ color:#fff; }
+#corte .section-title em{ color:var(--gold-light); }
+#corte .corte-title{ color:var(--gold-light); }
+#corte .corte-list li{ color:rgba(255,255,255,.85); }
 
 .corte-grid { 
   display:grid; 
@@ -346,7 +359,10 @@ body { font-family: var(--sans); background: var(--cream); color: var(--text); o
 /* ==============================
    DETAILS
    ============================== */
-#details { background:linear-gradient(160deg,#faf6ee,var(--warm)); }
+#details { background:linear-gradient(160deg,rgba(16,24,43,.55),rgba(30,42,71,.45)),url('fondo1.png') center/cover no-repeat var(--navy-dark); }
+#details .eyebrow{ color:var(--gold-light); }
+#details .section-title{ color:#fff; }
+#details .section-title em{ color:var(--gold-light); }
 .detail-cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:1.5rem; margin:3rem 0; }
 .detail-card { background:var(--white); border:1px solid var(--gold-light); border-radius:8px; padding:2rem 1.5rem; text-align:center; transition:transform .35s,box-shadow .35s; }
 .detail-card:hover { transform:translateY(-4px); box-shadow:0 8px 28px rgba(30,42,71,.14); }
@@ -363,7 +379,13 @@ body { font-family: var(--sans); background: var(--cream); color: var(--text); o
 /* ==============================
    ITINERARY
    ============================== */
-#itinerary { background:var(--white); }
+#itinerary { background:linear-gradient(160deg,rgba(16,24,43,.55),rgba(30,42,71,.45)),url('fondo2.png') center/cover no-repeat var(--navy-dark); }
+#itinerary .eyebrow{ color:var(--gold-light); }
+#itinerary .section-title{ color:#fff; }
+#itinerary .section-title em{ color:var(--gold-light); }
+#itinerary .tl-time{ color:var(--gold-light); }
+#itinerary .tl-title{ color:#fff; }
+#itinerary .tl-desc{ color:rgba(255,255,255,.7); }
 .timeline { max-width:580px; margin:3.5rem auto 0; padding-left:2rem; position:relative; }
 .timeline::before { content:''; position:absolute; left:5px; top:10px; bottom:10px; width:1px; background:linear-gradient(180deg,transparent,var(--gold-light) 8%,var(--gold-light) 92%,transparent); }
 .tl-item { position:relative; padding-left:1.75rem; margin-bottom:2.5rem; }
@@ -376,7 +398,7 @@ body { font-family: var(--sans); background: var(--cream); color: var(--text); o
 /* ==============================
    GALLERY (placeholders, sin fotos)
    ============================== */
-#gallery { background:linear-gradient(160deg,var(--navy-mid),var(--navy-dark)); padding:5rem 2.5rem; position:relative; overflow:hidden; }
+#gallery { background:linear-gradient(160deg,rgba(42,58,94,.55),rgba(16,24,43,.68)),url('fondo1.png') center/cover no-repeat var(--navy-dark); padding:5rem 2.5rem; position:relative; overflow:hidden; }
 #gallery::before { content:''; position:absolute; inset:0; pointer-events:none; background:radial-gradient(circle at 10% 90%,rgba(184,147,90,.14) 0%,transparent 40%), radial-gradient(circle at 90% 10%,rgba(221,192,138,.08) 0%,transparent 40%); }
 #gallery .section-title { color:rgba(255,255,255,.9); }
 #gallery .section-title em { color:var(--gold-light); }
@@ -407,7 +429,12 @@ body { font-family: var(--sans); background: var(--cream); color: var(--text); o
 /* ==============================
    DRESS CODE
    ============================== */
-#dresscode { background:var(--white); text-align:center; }
+#dresscode { background:linear-gradient(160deg,rgba(16,24,43,.55),rgba(30,42,71,.45)),url('fondo2.png') center/cover no-repeat var(--navy-dark); text-align:center; }
+#dresscode .eyebrow{ color:var(--gold-light); }
+#dresscode .section-title{ color:#fff; }
+#dresscode .section-title em{ color:var(--gold-light); }
+#dresscode .dress-badge{ border-color:var(--gold-light); color:var(--gold-light); }
+#dresscode .dresscode-note{ color:rgba(255,255,255,.75); }
 .dress-badge { display:inline-block; padding:.5rem 1.75rem; border:1px solid var(--navy); border-radius:50px; font-size:.6rem; letter-spacing:.4em; text-transform:uppercase; color:var(--navy); margin-bottom:2.25rem; }
 .swatches { display:flex; gap:1.75rem; justify-content:center; flex-wrap:wrap; margin:2.25rem 0; }
 .swatch { display:flex; flex-direction:column; align-items:center; gap:.65rem; }
@@ -423,7 +450,10 @@ body { font-family: var(--sans); background: var(--cream); color: var(--text); o
 /* ==============================
    GIFTS
    ============================== */
-#gifts { background:linear-gradient(160deg,#faf6ee,var(--warm)); text-align:center; }
+#gifts { background:linear-gradient(160deg,rgba(16,24,43,.55),rgba(30,42,71,.45)),url('fondo1.png') center/cover no-repeat var(--navy-dark); text-align:center; }
+#gifts .eyebrow{ color:var(--gold-light); }
+#gifts .section-title{ color:#fff; }
+#gifts .section-title em{ color:var(--gold-light); }
 .gift-cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1.5rem; margin-top:2.75rem; }
 .gift-card { background:var(--white); border:1px solid var(--gold-light); border-radius:10px; padding:2.25rem 1.5rem; text-align:center; transition:transform .35s,box-shadow .35s; }
 .gift-card:hover { transform:translateY(-5px); box-shadow:0 10px 32px rgba(30,42,71,.14); }
@@ -437,7 +467,7 @@ body { font-family: var(--sans); background: var(--cream); color: var(--text); o
 /* ==============================
    RSVP
    ============================== */
-#rsvp { background:linear-gradient(160deg,var(--navy),var(--navy-dark)); text-align:center; position:relative; overflow:hidden; }
+#rsvp { background:linear-gradient(160deg,rgba(30,42,71,.55),rgba(16,24,43,.68)),url('fondo1.png') center/cover no-repeat var(--navy-dark); text-align:center; position:relative; overflow:hidden; }
 #rsvp::before { content:''; position:absolute; inset:0; pointer-events:none; background:radial-gradient(circle at 80% 20%,rgba(184,147,90,.12) 0%,transparent 40%); }
 #rsvp .section-title { color:#fff; }
 .rsvp-deadline { font-size:.6rem; letter-spacing:.3em; text-transform:uppercase; color:rgba(255,255,255,.35); margin:-1rem 0 2.75rem; display:block; }
@@ -457,13 +487,20 @@ body { font-family: var(--sans); background: var(--cream); color: var(--text); o
 /* ==============================
    CONTACT
    ============================== */
-#contact { background:var(--cream); text-align:center; }
+#contact { background:linear-gradient(160deg,rgba(16,24,43,.55),rgba(30,42,71,.45)),url('fondo2.png') center/cover no-repeat var(--navy-dark); text-align:center; }
+#contact .eyebrow{ color:var(--gold-light); }
+#contact .section-title{ color:#fff; }
+#contact .section-title em{ color:var(--gold-light); }
+#contact .contact-lbl{ color:var(--gold-light); }
+#contact .contact-name{ color:#fff; }
+#contact .btn-pill{ border-color:var(--gold-light); color:var(--gold-light); }
+#contact .btn-pill:hover{ background:var(--gold-light); color:#1a1408; }
 .contact-grid { display:flex; gap:3.5rem; justify-content:center; flex-wrap:wrap; margin-top:2.75rem; }
 .contact-lbl { font-size:.56rem; letter-spacing:.42em; text-transform:uppercase; color:var(--gold-dark); margin-bottom:.4rem; }
 .contact-name { font-family:var(--serif); font-size:1.25rem; color:var(--text); margin-bottom:.25rem; }
 
 /* FOOTER */
-footer { background:linear-gradient(135deg,var(--navy),var(--navy-dark)); text-align:center; padding:4rem 2rem; }
+footer { background:linear-gradient(135deg,rgba(30,42,71,.55),rgba(16,24,43,.68)),url('fondo1.png') center/cover no-repeat var(--navy-dark); text-align:center; padding:4rem 2rem; }
 .footer-names { font-family:var(--script); font-size:clamp(2.8rem,7vw,4.5rem); color:var(--gold-light); margin-bottom:.5rem; }
 .footer-date { font-size:.58rem; letter-spacing:.45em; text-transform:uppercase; color:rgba(255,255,255,.28); margin-bottom:1.5rem; }
 .footer-orn { display:flex; align-items:center; justify-content:center; gap:1rem; }
@@ -555,9 +592,51 @@ body.env-open { overflow:hidden; }
   margin: 0 auto 0.7rem;
 }
 
+/* ==============================
+   FONDO ÚNICO (modo alterno de fondo)
+   ============================== */
+#page-bg-fixed{
+  position:fixed; inset:0; z-index:-1;
+  background:linear-gradient(160deg,rgba(16,24,43,.5),rgba(16,24,43,.68)),url('fondo2.png') center/cover no-repeat var(--navy-dark);
+  display:none;
+}
+body.bg-solo #page-bg-fixed{ display:block; }
+body.bg-solo #bienvenida,
+body.bg-solo #esperamos,
+body.bg-solo #countdown,
+body.bg-solo #familia,
+body.bg-solo #corte,
+body.bg-solo #details,
+body.bg-solo #itinerary,
+body.bg-solo #gallery,
+body.bg-solo #dresscode,
+body.bg-solo #gifts,
+body.bg-solo #rsvp,
+body.bg-solo #contact,
+body.bg-solo footer{
+  background:linear-gradient(160deg,rgba(16,24,43,.22),rgba(16,24,43,.4)) !important;
+}
+
+#bg-mode-toggle{
+  position:fixed; bottom:1.1rem; left:50%; transform:translateX(-50%);
+  z-index:200;
+  background:rgba(16,24,43,.86); border:1px solid var(--gold-light);
+  border-radius:50px; padding:.6rem 1.3rem;
+  font-family:var(--sans); font-size:.54rem; letter-spacing:.1em; text-transform:uppercase;
+  color:var(--gold-light); cursor:pointer; white-space:nowrap;
+  backdrop-filter:blur(10px); box-shadow:0 4px 22px rgba(0,0,0,.35);
+  transition:.3s;
+}
+#bg-mode-toggle:hover{ background:var(--navy); }
+@media(max-width:480px){
+  #bg-mode-toggle{ bottom:.75rem; font-size:.48rem; padding:.5rem 1rem; }
+}
+
 </style>
 </head>
 <body>
+
+<div id="page-bg-fixed"></div>
 
 <!-- ======================== SPRITE DE ÍCONOS (herradura, sombrero, ramita floral) ======================== -->
 <svg style="display:none" aria-hidden="true">
@@ -625,6 +704,9 @@ body.env-open { overflow:hidden; }
 
 </div>
 
+
+<!-- FONDO: SECCIONES / ÚNICO -->
+<button id="bg-mode-toggle" onclick="toggleBgMode()">Fondo: Secciones</button>
 
 <!-- MUSIC -->
 <div id="music-bar">
@@ -865,8 +947,8 @@ body.env-open { overflow:hidden; }
     </div>
 
     <!-- MAP: Misa -->
-    <p style="font-family:var(--serif);font-size:1.1rem;color:var(--text-muted);margin:2.5rem 0 .75rem;text-align:center"><em>Capilla Santo Niño de Atocha</em></p>
-    <p style="font-size:.78rem;color:var(--text-muted);margin-bottom:.75rem;text-align:center">Samalayuca · Misa 5:00 PM</p>
+    <p style="font-family:var(--serif);font-size:1.1rem;color:#fff;margin:2.5rem 0 .75rem;text-align:center"><em>Capilla Santo Niño de Atocha</em></p>
+    <p style="font-size:.78rem;color:rgba(255,255,255,.7);margin-bottom:.75rem;text-align:center">Samalayuca · Misa 5:00 PM</p>
     <div class="map-box reveal">
       <div class="map-grid-lines"></div>
       <div class="map-roads"></div>
@@ -884,8 +966,8 @@ body.env-open { overflow:hidden; }
     </div>
 
     <!-- MAP: Comida -->
-    <p style="font-family:var(--serif);font-size:1.1rem;color:var(--text-muted);margin:2.5rem 0 .75rem;text-align:center"><em>Calle Samalayuca 144</em></p>
-    <p style="font-size:.78rem;color:var(--text-muted);margin-bottom:.75rem;text-align:center">Calle Samalayuca esq. Crescencio Velador, núm. 144 · Comida 12:30 – 3:00 PM</p>
+    <p style="font-family:var(--serif);font-size:1.1rem;color:#fff;margin:2.5rem 0 .75rem;text-align:center"><em>Calle Samalayuca 144</em></p>
+    <p style="font-size:.78rem;color:rgba(255,255,255,.7);margin-bottom:.75rem;text-align:center">Calle Samalayuca esq. Crescencio Velador, núm. 144 · Comida 12:30 – 3:00 PM</p>
     <div class="map-box reveal">
       <div class="map-grid-lines"></div>
       <div class="map-roads"></div>
@@ -903,8 +985,8 @@ body.env-open { overflow:hidden; }
     </div>
 
     <!-- MAP: Baile -->
-    <p style="font-family:var(--serif);font-size:1.1rem;color:var(--text-muted);margin:2.5rem 0 .75rem;text-align:center"><em>Plaza del Pueblo</em></p>
-    <p style="font-size:.78rem;color:var(--text-muted);margin-bottom:.75rem;text-align:center">Baile 9:00 PM – 2:00 AM</p>
+    <p style="font-family:var(--serif);font-size:1.1rem;color:#fff;margin:2.5rem 0 .75rem;text-align:center"><em>Plaza del Pueblo</em></p>
+    <p style="font-size:.78rem;color:rgba(255,255,255,.7);margin-bottom:.75rem;text-align:center">Baile 9:00 PM – 2:00 AM</p>
     <div class="map-box reveal">
       <div class="map-grid-lines"></div>
       <div class="map-roads"></div>
@@ -1023,7 +1105,7 @@ body.env-open { overflow:hidden; }
     <span class="eyebrow reveal">Regalo</span>
     <h2 class="section-title reveal">Tu presencia es <em>el mejor regalo</em></h2>
     <div class="divider-line"></div>
-    <p class="reveal" style="color:var(--text-muted);max-width:480px;margin:.75rem auto 0;font-size:.875rem;line-height:1.8">
+    <p class="reveal" style="color:rgba(255,255,255,.75);max-width:480px;margin:.75rem auto 0;font-size:.875rem;line-height:1.8">
       Se recibe cualquier tipo de regalo, o si lo prefieres, también habrá un lugar especial para tu sobre.
     </p>
 
@@ -1046,7 +1128,7 @@ body.env-open { overflow:hidden; }
 <section id="esperamos">
   <div class="esperamos-row reveal">
     <svg class="icon-horseshoe"><use href="#ico-horseshoe"/></svg>
-    <svg style="width:26px;height:26px;color:var(--gold-dark)"><use href="#ico-star"/></svg>
+    <svg style="width:26px;height:26px;color:var(--gold-light)"><use href="#ico-star"/></svg>
     <svg class="icon-horseshoe" style="transform:scaleX(-1)"><use href="#ico-horseshoe"/></svg>
   </div>
   <p class="esperamos-script reveal">Le Esperamos</p>
@@ -1138,6 +1220,19 @@ body.env-open { overflow:hidden; }
     if(ov) ov.remove();
     document.body.classList.remove('env-open');
   }
+})();
+
+/* ---- MODO DE FONDO (secciones vs. único) ---- */
+function toggleBgMode(){
+  const solo = document.body.classList.toggle('bg-solo');
+  document.getElementById('bg-mode-toggle').textContent = solo ? 'Fondo: Único' : 'Fondo: Secciones';
+  localStorage.setItem('bgMode', solo ? 'solo' : 'secciones');
+}
+(function(){
+  const solo = localStorage.getItem('bgMode') === 'solo';
+  if(solo) document.body.classList.add('bg-solo');
+  const btn = document.getElementById('bg-mode-toggle');
+  if(btn) btn.textContent = solo ? 'Fondo: Único' : 'Fondo: Secciones';
 })();
 
 function openEnvelope(){
