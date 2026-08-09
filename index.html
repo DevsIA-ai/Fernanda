@@ -215,7 +215,7 @@ body { font-family: var(--sans); background: var(--cream); color: var(--text); o
 /* ==============================
    BIENVENIDA
    ============================== */
-#bienvenida { background:linear-gradient(160deg,rgba(16,24,43,.55),rgba(30,42,71,.45)),url('fonde3.png') center/cover no-repeat var(--navy-dark); position:relative; overflow:hidden; }
+#bienvenida { background:linear-gradient(160deg,rgba(16,24,43,.22),rgba(16,24,43,.4)); position:relative; overflow:hidden; }
 #bienvenida .bienvenida-text{ color:rgba(255,255,255,.88); }
 #bienvenida .bienvenida-parents{ color:var(--gold-light); }
 #bienvenida .bienvenida-invite{ color:rgba(255,255,255,.72); }
@@ -239,7 +239,7 @@ body { font-family: var(--sans); background: var(--cream); color: var(--text); o
 /* ==============================
    LE ESPERAMOS (transición antes del RSVP)
    ============================== */
-#esperamos { background:linear-gradient(160deg,rgba(16,24,43,.55),rgba(30,42,71,.45)),url('fondo2.png') center/cover no-repeat var(--navy-dark); text-align:center; padding:4.5rem 2rem; position:relative; }
+#esperamos { background:linear-gradient(160deg,rgba(16,24,43,.22),rgba(16,24,43,.4)); text-align:center; padding:4.5rem 2rem; position:relative; }
 #esperamos .esperamos-script{ color:var(--gold-light); }
 #esperamos .esperamos-sub{ color:rgba(255,255,255,.65); }
 .esperamos-row { display:flex; align-items:center; justify-content:center; gap:1.5rem; margin-bottom:1rem; }
@@ -251,7 +251,7 @@ body { font-family: var(--sans); background: var(--cream); color: var(--text); o
    COUNTDOWN — RING CLOCK
    ============================== */
 #countdown {
-  background:linear-gradient(135deg,rgba(30,42,71,.55) 0%,rgba(16,24,43,.68) 100%),url('fondo2.png') center/cover no-repeat var(--navy-dark);
+  background:linear-gradient(160deg,rgba(16,24,43,.22),rgba(16,24,43,.4));
   padding:5rem 2rem; text-align:center; position:relative; overflow:hidden;
 }
 #countdown::before {
@@ -276,7 +276,7 @@ body { font-family: var(--sans); background: var(--cream); color: var(--text); o
 /* ==============================
    FAMILIA
    ============================== */
-#familia { background:linear-gradient(160deg,rgba(16,24,43,.55),rgba(30,42,71,.45)),url('fondo1.png') center/cover no-repeat var(--navy-dark); }
+#familia { background:linear-gradient(160deg,rgba(16,24,43,.22),rgba(16,24,43,.4)); }
 #familia .eyebrow{ color:var(--gold-light); }
 #familia .section-title{ color:#fff; }
 #familia .section-title em{ color:var(--gold-light); }
@@ -291,7 +291,7 @@ body { font-family: var(--sans); background: var(--cream); color: var(--text); o
    CORTE DE HONOR
    ============================== */
 #corte {
-  background:linear-gradient(160deg,rgba(16,24,43,.55),rgba(30,42,71,.45)),url('fondo2.png') center/cover no-repeat var(--navy-dark);
+  background:linear-gradient(160deg,rgba(16,24,43,.22),rgba(16,24,43,.4));
 }
 #corte .eyebrow{ color:var(--gold-light); }
 #corte .section-title{ color:#fff; }
@@ -359,7 +359,7 @@ body { font-family: var(--sans); background: var(--cream); color: var(--text); o
 /* ==============================
    DETAILS
    ============================== */
-#details { background:linear-gradient(160deg,rgba(16,24,43,.55),rgba(30,42,71,.45)),url('fondo1.png') center/cover no-repeat var(--navy-dark); }
+#details { background:linear-gradient(160deg,rgba(16,24,43,.22),rgba(16,24,43,.4)); }
 #details .eyebrow{ color:var(--gold-light); }
 #details .section-title{ color:#fff; }
 #details .section-title em{ color:var(--gold-light); }
@@ -379,7 +379,7 @@ body { font-family: var(--sans); background: var(--cream); color: var(--text); o
 /* ==============================
    ITINERARY
    ============================== */
-#itinerary { background:linear-gradient(160deg,rgba(16,24,43,.55),rgba(30,42,71,.45)),url('fondo2.png') center/cover no-repeat var(--navy-dark); }
+#itinerary { background:linear-gradient(160deg,rgba(16,24,43,.22),rgba(16,24,43,.4)); }
 #itinerary .eyebrow{ color:var(--gold-light); }
 #itinerary .section-title{ color:#fff; }
 #itinerary .section-title em{ color:var(--gold-light); }
@@ -398,14 +398,14 @@ body { font-family: var(--sans); background: var(--cream); color: var(--text); o
 /* ==============================
    GALLERY (placeholders, sin fotos)
    ============================== */
-#gallery { background:linear-gradient(160deg,rgba(42,58,94,.55),rgba(16,24,43,.68)),url('fondo1.png') center/cover no-repeat var(--navy-dark); padding:5rem 2.5rem; position:relative; overflow:hidden; }
+#gallery { background:linear-gradient(160deg,rgba(16,24,43,.22),rgba(16,24,43,.4)); padding:5rem 2.5rem; position:relative; overflow:hidden; }
 #gallery::before { content:''; position:absolute; inset:0; pointer-events:none; background:radial-gradient(circle at 10% 90%,rgba(184,147,90,.14) 0%,transparent 40%), radial-gradient(circle at 90% 10%,rgba(221,192,138,.08) 0%,transparent 40%); }
 #gallery .section-title { color:rgba(255,255,255,.9); }
 #gallery .section-title em { color:var(--gold-light); }
-.gallery-grid { display:grid; grid-template-columns:2fr 1fr 1fr; grid-template-rows:210px 210px; gap:.85rem; margin-top:2.5rem; max-width:840px; margin-left:auto; margin-right:auto; }
-.g-cell { border-radius:6px; overflow:hidden; cursor:pointer; transition:transform .35s; }
+.gallery-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:.7rem; margin-top:2.5rem; max-width:900px; margin-left:auto; margin-right:auto; }
+.g-cell { border-radius:6px; overflow:hidden; cursor:pointer; transition:transform .35s; aspect-ratio:3/4; background:var(--navy-mid); }
+.g-cell:first-child { grid-column:1 / -1; aspect-ratio:16/10; }
 .g-cell:hover { transform:scale(.984); }
-.g-cell:first-child { grid-row:span 2; }
 .g-inner { width:100%; height:100%; display:flex; align-items:center; justify-content:center; font-family:var(--sans); font-size:.72rem; letter-spacing:.1em; color:rgba(255,255,255,.45); transition:transform .35s; }
 .g-inner img {
   width:100%;
@@ -414,22 +414,61 @@ body { font-family: var(--sans); background: var(--cream); color: var(--text); o
   display:block;
 }
 .g-cell:hover .g-inner { transform:scale(1.05); }
-.g-cell:nth-child(1){background:linear-gradient(135deg,#3d4f74,#1e2a47)}
-.g-cell:nth-child(2){background:linear-gradient(135deg,#b8935a,#8a6a3a)}
-.g-cell:nth-child(3){background:linear-gradient(135deg,#c9b98a,#a08c5c)}
-.g-cell:nth-child(4){background:linear-gradient(135deg,#556a95,#2a3a5e)}
-.g-cell:nth-child(5){background:linear-gradient(135deg,#ddc08a,#b8935a)}
-.gallery-hint { text-align:center; font-size:.6rem; letter-spacing:.25em; text-transform:uppercase; color:rgba(255,255,255,.32); margin-top:1.25rem; }
-@media(max-width:560px){
-  .gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:auto}
-  .g-cell:first-child{grid-column:span 2;height:180px}
-  .g-cell{height:140px}
+@media(min-width:640px){
+  .gallery-grid{ grid-template-columns:repeat(3,1fr); }
 }
+
+/* ==============================
+   LIVE GALLERY (fotos de invitados, en vivo)
+   ============================== */
+#live-gallery { background:linear-gradient(160deg,rgba(16,24,43,.22),rgba(16,24,43,.4)); padding:4.5rem 2.5rem 5rem; position:relative; overflow:hidden; }
+#live-gallery::before { content:''; position:absolute; inset:0; pointer-events:none; background:radial-gradient(circle at 10% 90%,rgba(184,147,90,.14) 0%,transparent 40%), radial-gradient(circle at 90% 10%,rgba(221,192,138,.08) 0%,transparent 40%); }
+#live-gallery .section-title { color:rgba(255,255,255,.9); }
+#live-gallery .section-title em { color:var(--gold-light); }
+.live-gallery-hint { position:relative; z-index:1; font-family:var(--sans); font-size:.78rem; letter-spacing:.03em; color:rgba(255,255,255,.6); margin-top:.6rem; }
+.live-grid { position:relative; z-index:1; display:grid; grid-template-columns:repeat(3,1fr); gap:.6rem; margin-top:2rem; max-width:900px; margin-left:auto; margin-right:auto; }
+.live-cell { border-radius:6px; overflow:hidden; cursor:pointer; aspect-ratio:1/1; background:var(--navy-mid); transition:transform .3s; }
+.live-cell:hover { transform:scale(1.04); }
+.live-cell img { width:100%; height:100%; object-fit:cover; display:block; }
+@media(max-width:520px){ .live-grid{ grid-template-columns:repeat(2,1fr); } }
+.live-gallery-cta {
+  position:relative; z-index:1; display:inline-flex; align-items:center; gap:.4rem;
+  margin-top:2.25rem; padding:.85rem 1.8rem; border:1px solid var(--gold-light); border-radius:50px;
+  font-family:var(--sans); font-size:.62rem; letter-spacing:.22em; text-transform:uppercase;
+  color:var(--gold-light); text-decoration:none; transition:.3s;
+}
+.live-gallery-cta:hover { background:var(--gold-light); color:var(--navy-dark); }
+
+/* ==============================
+   LIGHTBOX (foto en grande)
+   ============================== */
+.lightbox{
+  position:fixed; inset:0; z-index:500;
+  background:rgba(8,10,18,.94);
+  display:none; align-items:center; justify-content:center;
+  padding:3.5rem 1.1rem;
+  backdrop-filter:blur(6px);
+}
+.lightbox.show{ display:flex; }
+.lightbox img{
+  max-width:100%; max-height:100%;
+  border-radius:6px;
+  box-shadow:0 30px 80px rgba(0,0,0,.6);
+  object-fit:contain;
+}
+.lightbox-close{
+  position:fixed; top:1.1rem; right:1.1rem; z-index:501;
+  width:38px; height:38px; border-radius:50%;
+  background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.35);
+  color:#fff; font-size:1.3rem; line-height:1; cursor:pointer;
+  display:flex; align-items:center; justify-content:center;
+}
+.lightbox-close:hover{ background:rgba(255,255,255,.22); }
 
 /* ==============================
    DRESS CODE
    ============================== */
-#dresscode { background:linear-gradient(160deg,rgba(16,24,43,.55),rgba(30,42,71,.45)),url('fondo2.png') center/cover no-repeat var(--navy-dark); text-align:center; }
+#dresscode { background:linear-gradient(160deg,rgba(16,24,43,.22),rgba(16,24,43,.4)); text-align:center; }
 #dresscode .eyebrow{ color:var(--gold-light); }
 #dresscode .section-title{ color:#fff; }
 #dresscode .section-title em{ color:var(--gold-light); }
@@ -450,7 +489,7 @@ body { font-family: var(--sans); background: var(--cream); color: var(--text); o
 /* ==============================
    GIFTS
    ============================== */
-#gifts { background:linear-gradient(160deg,rgba(16,24,43,.55),rgba(30,42,71,.45)),url('fondo1.png') center/cover no-repeat var(--navy-dark); text-align:center; }
+#gifts { background:linear-gradient(160deg,rgba(16,24,43,.22),rgba(16,24,43,.4)); text-align:center; }
 #gifts .eyebrow{ color:var(--gold-light); }
 #gifts .section-title{ color:#fff; }
 #gifts .section-title em{ color:var(--gold-light); }
@@ -467,7 +506,7 @@ body { font-family: var(--sans); background: var(--cream); color: var(--text); o
 /* ==============================
    RSVP
    ============================== */
-#rsvp { background:linear-gradient(160deg,rgba(30,42,71,.55),rgba(16,24,43,.68)),url('fondo1.png') center/cover no-repeat var(--navy-dark); text-align:center; position:relative; overflow:hidden; }
+#rsvp { background:linear-gradient(160deg,rgba(16,24,43,.22),rgba(16,24,43,.4)); text-align:center; position:relative; overflow:hidden; }
 #rsvp::before { content:''; position:absolute; inset:0; pointer-events:none; background:radial-gradient(circle at 80% 20%,rgba(184,147,90,.12) 0%,transparent 40%); }
 #rsvp .section-title { color:#fff; }
 .rsvp-deadline { font-size:.6rem; letter-spacing:.3em; text-transform:uppercase; color:rgba(255,255,255,.35); margin:-1rem 0 2.75rem; display:block; }
@@ -487,7 +526,7 @@ body { font-family: var(--sans); background: var(--cream); color: var(--text); o
 /* ==============================
    CONTACT
    ============================== */
-#contact { background:linear-gradient(160deg,rgba(16,24,43,.55),rgba(30,42,71,.45)),url('fondo2.png') center/cover no-repeat var(--navy-dark); text-align:center; }
+#contact { background:linear-gradient(160deg,rgba(16,24,43,.22),rgba(16,24,43,.4)); text-align:center; }
 #contact .eyebrow{ color:var(--gold-light); }
 #contact .section-title{ color:#fff; }
 #contact .section-title em{ color:var(--gold-light); }
@@ -500,7 +539,7 @@ body { font-family: var(--sans); background: var(--cream); color: var(--text); o
 .contact-name { font-family:var(--serif); font-size:1.25rem; color:var(--text); margin-bottom:.25rem; }
 
 /* FOOTER */
-footer { background:linear-gradient(135deg,rgba(30,42,71,.55),rgba(16,24,43,.68)),url('fondo1.png') center/cover no-repeat var(--navy-dark); text-align:center; padding:4rem 2rem; }
+footer { background:linear-gradient(160deg,rgba(16,24,43,.22),rgba(16,24,43,.4)); text-align:center; padding:4rem 2rem; }
 .footer-names { font-family:var(--script); font-size:clamp(2.8rem,7vw,4.5rem); color:var(--gold-light); margin-bottom:.5rem; }
 .footer-date { font-size:.58rem; letter-spacing:.45em; text-transform:uppercase; color:rgba(255,255,255,.28); margin-bottom:1.5rem; }
 .footer-orn { display:flex; align-items:center; justify-content:center; gap:1rem; }
@@ -562,6 +601,7 @@ body.env-open { overflow:hidden; }
   #top-back-link { left:.75rem; top:.75rem; padding:.45rem .8rem; font-size:.5rem; }
   #music-bar { right:.75rem; top:.75rem; }
   .attend-row { flex-direction:column; }
+  .rsvp-btn-row { flex-direction:column; }
   .contact-grid { gap:2rem; }
   .hero-corner-horseshoe { width:40px; height:48px; }
   .hero-corner-horseshoe.left { left:.75rem; top:1.5rem; }
@@ -593,43 +633,11 @@ body.env-open { overflow:hidden; }
 }
 
 /* ==============================
-   FONDO ÚNICO (modo alterno de fondo)
+   FONDO ÚNICO
    ============================== */
 #page-bg-fixed{
   position:fixed; inset:0; z-index:-1;
   background:linear-gradient(160deg,rgba(16,24,43,.5),rgba(16,24,43,.68)),url('fondo2.png') center/cover no-repeat var(--navy-dark);
-  display:none;
-}
-body.bg-solo #page-bg-fixed{ display:block; }
-body.bg-solo #bienvenida,
-body.bg-solo #esperamos,
-body.bg-solo #countdown,
-body.bg-solo #familia,
-body.bg-solo #corte,
-body.bg-solo #details,
-body.bg-solo #itinerary,
-body.bg-solo #gallery,
-body.bg-solo #dresscode,
-body.bg-solo #gifts,
-body.bg-solo #rsvp,
-body.bg-solo #contact,
-body.bg-solo footer{
-  background:linear-gradient(160deg,rgba(16,24,43,.22),rgba(16,24,43,.4)) !important;
-}
-
-#bg-mode-toggle{
-  position:fixed; bottom:1.1rem; left:50%; transform:translateX(-50%);
-  z-index:200;
-  background:rgba(16,24,43,.86); border:1px solid var(--gold-light);
-  border-radius:50px; padding:.6rem 1.3rem;
-  font-family:var(--sans); font-size:.54rem; letter-spacing:.1em; text-transform:uppercase;
-  color:var(--gold-light); cursor:pointer; white-space:nowrap;
-  backdrop-filter:blur(10px); box-shadow:0 4px 22px rgba(0,0,0,.35);
-  transition:.3s;
-}
-#bg-mode-toggle:hover{ background:var(--navy); }
-@media(max-width:480px){
-  #bg-mode-toggle{ bottom:.75rem; font-size:.48rem; padding:.5rem 1rem; }
 }
 
 </style>
@@ -637,6 +645,12 @@ body.bg-solo footer{
 <body>
 
 <div id="page-bg-fixed"></div>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" class="lightbox" onclick="closeLightbox()">
+  <button class="lightbox-close" onclick="closeLightbox()" aria-label="Cerrar">&times;</button>
+  <img id="lightbox-img" src="" alt="" onclick="event.stopPropagation()">
+</div>
 
 <!-- ======================== SPRITE DE ÍCONOS (herradura, sombrero, ramita floral) ======================== -->
 <svg style="display:none" aria-hidden="true">
@@ -704,9 +718,6 @@ body.bg-solo footer{
 
 </div>
 
-
-<!-- FONDO: SECCIONES / ÚNICO -->
-<button id="bg-mode-toggle" onclick="toggleBgMode()">Fondo: Secciones</button>
 
 <!-- MUSIC -->
 <div id="music-bar">
@@ -1043,37 +1054,86 @@ body.bg-solo footer{
     <div class="divider-line" style="background:linear-gradient(90deg,transparent,rgba(184,147,90,.4),transparent)"></div>
 
       <div class="gallery-grid reveal">
-        <div class="g-cell">
+        <div class="g-cell" onclick="openLightbox('imagen1.jfif')">
           <div class="g-inner">
             <img src="imagen1.jfif" alt="">
           </div>
         </div>
 
-        <div class="g-cell">
+        <div class="g-cell" onclick="openLightbox('imagen2.jfif')">
           <div class="g-inner">
             <img src="imagen2.jfif" alt="">
           </div>
         </div>
 
-        <div class="g-cell">
+        <div class="g-cell" onclick="openLightbox('imagen3.jfif')">
           <div class="g-inner">
             <img src="imagen3.jfif" alt="">
           </div>
         </div>
 
-        <div class="g-cell">
+        <div class="g-cell" onclick="openLightbox('imagen4.jfif')">
           <div class="g-inner">
             <img src="imagen4.jfif" alt="">
           </div>
         </div>
 
-        <div class="g-cell">
+        <div class="g-cell" onclick="openLightbox('imagen5.jfif')">
           <div class="g-inner">
             <img src="imagen5.jfif" alt="">
           </div>
         </div>
+
+        <div class="g-cell" onclick="openLightbox('6.jpg')">
+          <div class="g-inner">
+            <img src="6.jpg" alt="">
+          </div>
+        </div>
+
+        <div class="g-cell" onclick="openLightbox('7.jpg')">
+          <div class="g-inner">
+            <img src="7.jpg" alt="">
+          </div>
+        </div>
+
+        <div class="g-cell" onclick="openLightbox('8.jpg')">
+          <div class="g-inner">
+            <img src="8.jpg" alt="">
+          </div>
+        </div>
+
+        <div class="g-cell" onclick="openLightbox('9.jpg')">
+          <div class="g-inner">
+            <img src="9.jpg" alt="">
+          </div>
+        </div>
+
+        <div class="g-cell" onclick="openLightbox('10.jpg')">
+          <div class="g-inner">
+            <img src="10.jpg" alt="">
+          </div>
+        </div>
+
+        <div class="g-cell" onclick="openLightbox('11.jpg')">
+          <div class="g-inner">
+            <img src="11.jpg" alt="">
+          </div>
+        </div>
       </div>
-    <p class="gallery-hint">Espacio reservado para tus fotos</p>
+  </div>
+</section>
+
+<!-- ======================== LIVE GALLERY ======================== -->
+<section id="live-gallery">
+  <div class="container--wide" style="text-align:center">
+    <span class="eyebrow reveal">El día del evento</span>
+    <h2 class="section-title reveal">Galería <em>en vivo</em></h2>
+    <div class="divider-line reveal" style="background:linear-gradient(90deg,transparent,rgba(184,147,90,.4),transparent)"></div>
+    <p class="live-gallery-hint reveal" id="live-gallery-hint">Cargando fotos…</p>
+
+    <div class="live-grid" id="live-gallery-grid"></div>
+
+    <a class="live-gallery-cta reveal" href="https://arleth-fernanda.netlify.app/" target="_blank" rel="noopener">Sube tus fotos aquí ↗</a>
   </div>
 </section>
 
@@ -1157,12 +1217,20 @@ body.bg-solo footer{
         <textarea class="f-textarea" id="rsvpMsg" placeholder="Un deseo para Arleth Fernanda"></textarea>
       </div>
 
-      <button type="button" class="btn-submit" onclick="sendWhatsApp()" style="display:flex;align-items:center;justify-content:center;gap:.65rem;width:100%">
-        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
-          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
-        </svg>
-        Enviar por WhatsApp · 656 265 6724
-      </button>
+      <div class="rsvp-btn-row" style="display:flex;gap:.75rem;flex-wrap:wrap">
+        <button type="button" class="btn-submit" onclick="sendWhatsApp('mom')" style="flex:1;min-width:230px;display:flex;align-items:center;justify-content:center;gap:.65rem">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+          </svg>
+          Confirmar con mamá · 656 265 6724
+        </button>
+        <button type="button" class="btn-submit" onclick="sendWhatsApp('dad')" style="flex:1;min-width:230px;display:flex;align-items:center;justify-content:center;gap:.65rem">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+          </svg>
+          Confirmar con papá · 656 599 2983
+        </button>
+      </div>
 
     </div>
   </div>
@@ -1211,6 +1279,18 @@ body.bg-solo footer{
 
 <!-- ======================== JAVASCRIPT ======================== -->
 <script>
+/* ---- LIGHTBOX (foto en grande) ---- */
+function openLightbox(src){
+  document.getElementById('lightbox-img').src = src;
+  document.getElementById('lightbox').classList.add('show');
+  document.body.style.overflow = 'hidden';
+}
+function closeLightbox(){
+  document.getElementById('lightbox').classList.remove('show');
+  document.getElementById('lightbox-img').src = '';
+  document.body.style.overflow = '';
+}
+
 /* ---- ENVELOPE ---- */
 (function(){
   document.body.classList.add('env-open');
@@ -1220,19 +1300,6 @@ body.bg-solo footer{
     if(ov) ov.remove();
     document.body.classList.remove('env-open');
   }
-})();
-
-/* ---- MODO DE FONDO (secciones vs. único) ---- */
-function toggleBgMode(){
-  const solo = document.body.classList.toggle('bg-solo');
-  document.getElementById('bg-mode-toggle').textContent = solo ? 'Fondo: Único' : 'Fondo: Secciones';
-  localStorage.setItem('bgMode', solo ? 'solo' : 'secciones');
-}
-(function(){
-  const solo = localStorage.getItem('bgMode') === 'solo';
-  if(solo) document.body.classList.add('bg-solo');
-  const btn = document.getElementById('bg-mode-toggle');
-  if(btn) btn.textContent = solo ? 'Fondo: Único' : 'Fondo: Secciones';
 })();
 
 function openEnvelope(){
@@ -1338,13 +1405,63 @@ function selectAttend(el, val){
   el.classList.add('sel');
   attendVal = val;
 }
-function sendWhatsApp(){
+const RSVP_CONTACTS = {
+  mom: '5216562656724',
+  dad: '5216565992983'
+};
+function sendWhatsApp(target){
+  const phone = RSVP_CONTACTS[target] || RSVP_CONTACTS.mom;
   const asistencia = attendVal === 'yes' ? 'Sí asistiré' : attendVal === 'no' ? 'Lo siento, No podré asistir' : '(sin seleccionar)';
   const msg = document.getElementById('rsvpMsg').value.trim();
   let texto = `Hola \n\n¿Asistiré a los XV años de Arleth Fernanda el 22 de Agosto de 2026?\n${asistencia}`;
   if(msg) texto += `\n\nMensaje: ${msg}`;
-  window.open('https://wa.me/5216562656724?text=' + encodeURIComponent(texto), '_blank');
+  window.open('https://wa.me/' + phone + '?text=' + encodeURIComponent(texto), '_blank');
 }
+</script>
+
+<!-- ---- GALERÍA EN VIVO (solo lectura, Firebase) ---- -->
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.13.2/firebase-app.js";
+import { getFirestore, collection, query, orderBy, limit, onSnapshot } from "https://www.gstatic.com/firebasejs/10.13.2/firebase-firestore.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyDkGX0Rd1Myc-7kyuDnfodwyqE7CtuywDA",
+  authDomain: "xv-arleth-fernanda.firebaseapp.com",
+  projectId: "xv-arleth-fernanda",
+  storageBucket: "xv-arleth-fernanda.firebasestorage.app",
+  messagingSenderId: "47688170245",
+  appId: "1:47688170245:web:7b0886a819220d1438556c"
+};
+
+const app = initializeApp(firebaseConfig);
+const db = getFirestore(app);
+
+const grid = document.getElementById('live-gallery-grid');
+const hint = document.getElementById('live-gallery-hint');
+
+const q = query(collection(db, "photos"), orderBy("createdAt", "desc"), limit(24));
+onSnapshot(q, (snap) => {
+  const photos = snap.docs.map(d => d.data());
+  grid.innerHTML = "";
+  hint.textContent = photos.length
+    ? `${photos.length} foto${photos.length === 1 ? "" : "s"} compartida${photos.length === 1 ? "" : "s"} hasta ahora`
+    : "Aún no hay fotos. ¡Sube la primera el día del evento!";
+
+  photos.forEach((p) => {
+    const cell = document.createElement("div");
+    cell.className = "live-cell";
+    const img = document.createElement("img");
+    img.src = p.url;
+    img.loading = "lazy";
+    img.alt = "Foto de " + (p.guestName || "invitado");
+    cell.appendChild(img);
+    cell.addEventListener("click", () => openLightbox(p.url));
+    grid.appendChild(cell);
+  });
+}, (err) => {
+  console.error(err);
+  hint.textContent = "No se pudo cargar la galería en vivo.";
+});
 </script>
 </body>
 </html>
